@@ -16,7 +16,7 @@ const LogoLines = ({ logos_row_images }: { logos_row_images: ImageType[] }) => {
 
 	const sliderSettings = {
 		arrows: false,
-		className: 'default_slider md:hidden',
+		className: 'default_slider md:!hidden',
 		speed: 800,
 		dots: true,
 		infinite: true,
@@ -38,7 +38,7 @@ const LogoLines = ({ logos_row_images }: { logos_row_images: ImageType[] }) => {
 	if (!logos_row_images.length) return null;
 	return (
 		<>
-			<div className='flex flex-col gap-20 max-md:hidden'>
+			<div className='flex flex-col gap-20 max-md:!hidden'>
 				{logoGroups.map((group, groupIdx) => (
 					<div key={groupIdx} className='whitespace-nowrap overflow-hidden w-[calc(100%+40px)] ml-[-20px]'>
 						<div className='flex w-max'>

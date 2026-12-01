@@ -605,7 +605,7 @@
 .footer_form .form_label {
 	@apply absolute left-5 text-base-bronze text-base top-1/2 transition-all -translate-y-1/2;
 }
-.footer_form .form_label span {
+.footer_form .form_label .form_required_indicator {
 	@apply hidden;
 }
 .footer_form .form_field.dirty .form_label {
